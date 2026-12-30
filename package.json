@@ -1,6 +1,6 @@
 {
   "name": "bog_LocalScript_app",
-  "version": "0.0.20261229153122",
+  "version": "0.0.20261230144810",
   "exports": {
     "node": {
       "import": "./node.mjs",
